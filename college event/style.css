@@ -1,0 +1,283 @@
+/* General Page Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa;
+}
+
+/* Header Section */
+header {
+  background-color: #0d47a1; /* dark blue */
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Header Title */
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Navigation Menu */
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b; /* yellow hover */
+}
+
+/* Login Button in Navbar */
+header .login-btn {
+  background: white;
+  color: #0d47a1;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+header .login-btn:hover {
+  background: #e3f2fd;  /* light blue hover */
+  color: #0d47a1;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Title */
+.container h2 {
+  margin-top: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #0d47a1;
+}
+
+/* Paragraph */
+.container p {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* General Buttons */
+button, .btn {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: #0d47a1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  background: #0d47a1;
+  color: white;
+}
+
+/* Registration Form Container */
+#registrationForm {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Title */
+#registrationForm h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #0d47a1;
+}
+
+/* Labels */
+#registrationForm label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: #333;
+}
+
+/* Input fields */
+#registrationForm input,
+#registrationForm select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Focus Effect */
+#registrationForm input:focus,
+#registrationForm select:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.3);
+}
+
+/* Submit Button */
+#registrationForm button {
+  background-color: #1976d2;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Button Hover */
+#registrationForm button:hover {
+  background-color: #0d47a1;
+}
+
+/* Success Message */
+.success-message {
+  display: none;
+  text-align: center;
+  margin-top: 15px;
+  padding: 10px;
+  background: #e8f5e9;
+  border: 1px solid #388e3c;
+  border-radius: 6px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* Login Page Styles */
+body.login-page {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login Container */
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.login-container label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Role Buttons */
+.role-btns {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.role-btns button {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.role-btns button.active {
+  background: #2575fc;
+  color: white;
+  border: none;
+}
+
+/* Links inside Login Form */
+.links {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.links a {
+  color: #2575fc;
+  text-decoration: none;
+}
+
+/* Login Button (inside login form) */
+.login-container .login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container .login-btn:hover {
+  opacity: 0.9;
+}

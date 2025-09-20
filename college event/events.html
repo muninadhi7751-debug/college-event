@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Events</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Our Events</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="admin.html">Admin</a>
+            <a href="alumni.html">Alumni</a>
+            <a href="interviews.html">Interviews</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Event Categories</h2>
+        <div class="filter-buttons">
+            <button onclick="filterEvents('all')">All</button>
+            <button onclick="filterEvents('technical')">Technical</button>
+            <button onclick="filterEvents('cultural')">Cultural</button>
+            <button onclick="filterEvents('sports')">Sports</button>
+        </div>
+
+        <div id="eventList">
+            <!-- Example Event -->
+            <div class="event" data-category="technical">
+                <h3>AI Workshop</h3>
+                <p><strong>Date:</strong> 10th July 2025</p>
+                <p><strong>Time:</strong> 10:00 AM</p>
+                <p><strong>Venue:</strong> Auditorium</p>
+                <p><strong>Department:</strong> Computer Science</p>
+                <p><strong>Description:</strong> Learn about AI trends.</p>
+                <p><strong>Price:</strong> ₹500</p>
+                <button onclick="showRegistration('AI Workshop',500)">Register</button>
+            </div>
+            <div class="event" data-category="cultural">
+                <h3>Dance Night</h3>
+                <p><strong>Date:</strong> 15th July 2025</p>
+                <p><strong>Time:</strong> 6:00 PM</p>
+                <p><strong>Venue:</strong> Cultural Hall</p>
+                <p><strong>Department:</strong> Arts</p>
+                <p><strong>Description:</strong> Enjoy cultural performances.</p>
+                <p><strong>Price:</strong> ₹300</p>
+                <button onclick="showRegistration('Dance Night',300)">Register</button>
+            </div>
+            <div class="event" data-category="sports">
+                <h3>Football Tournament</h3>
+                <p><strong>Date:</strong> 20th July 2025</p>
+                <p><strong>Time:</strong> 9:00 AM</p>
+                <p><strong>Venue:</strong> Sports Ground</p>
+                <p><strong>Department:</strong> Sports</p>
+                <p><strong>Description:</strong> Inter-college football competition.</p>
+                <p><strong>Price:</strong> ₹200</p>
+                <button onclick="showRegistration('Football Tournament',200)">Register</button>
+            </div>
+        </div>
+
+        <div id="registrationForm" style="display:none;">
+            <h2>Event Registration</h2>
+            <form id="regForm" onsubmit="processPayment(event)">
+                <input type="hidden" id="eventName" name="eventName">
+                <input type="hidden" id="eventPrice" name="eventPrice">
+                <label>Name:</label>
+                <input type="text" name="name" required>
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <label>Payment Method:</label>
+                <select name="paymentMethod" required>
+                    <option value="">Select</option>
+                    <option value="credit">Credit Card</option>
+                    <option value="debit">Debit Card</option>
+                    <option value="upi">UPI</option>
+                </select>
+                <button type="submit">Pay & Register</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        &copy; 2025 College Events. All rights reserved.
+    </footer>
+</body>
+</html>
